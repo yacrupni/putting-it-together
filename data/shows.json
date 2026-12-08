@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T19:21:51.484359+00:00",
+  "updatedAt": "2026-12-08T00:34:32.722394+00:00",
   "sources": {
     "schedule": "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
     "policies": "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"
   },
   "sourceWeek": [
-    "Mon. November 30",
-    "Tue. December 1",
-    "Wed. December 2",
-    "Thu. December 3",
-    "Fri. December 4",
-    "Sat. December 5",
-    "Sun. December 6"
+    "Mon. December 7",
+    "Tue. December 8",
+    "Wed. December 9",
+    "Thu. December 10",
+    "Fri. December 11",
+    "Sat. December 12",
+    "Sun. December 13"
   ],
   "durationMinutes": 180,
   "shows": [
@@ -161,7 +161,7 @@
           "19:00"
         ],
         [
-          "13:00"
+          "19:00"
         ],
         [
           "19:00"
@@ -579,6 +579,42 @@
       ]
     },
     {
+      "id": "dolly",
+      "name": "Dolly",
+      "week": [
+        [
+          "20:00"
+        ],
+        [
+          "20:00"
+        ],
+        [
+          "20:00"
+        ],
+        [
+          "20:00"
+        ],
+        [
+          "20:00"
+        ],
+        [
+          "20:00"
+        ],
+        []
+      ],
+      "scheduleNotes": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "venue": "",
+      "policies": []
+    },
+    {
       "id": "downstate",
       "name": "Downstate",
       "week": [
@@ -770,23 +806,25 @@
       "week": [
         [],
         [
-          "20:00"
+          "19:00"
+        ],
+        [
+          "13:00",
+          "19:00"
+        ],
+        [
+          "19:00"
+        ],
+        [
+          "19:00"
         ],
         [
           "14:00",
           "20:00"
         ],
         [
-          "20:00"
-        ],
-        [
-          "20:00"
-        ],
-        [
-          "14:00",
-          "20:00"
-        ],
-        []
+          "15:00"
+        ]
       ],
       "scheduleNotes": [
         "",
@@ -795,7 +833,7 @@
         "",
         "",
         "",
-        "OPENING"
+        ""
       ],
       "venue": "Sam S. Shubert Theatre - 225 W. 44th St., betw. 7th and 8th Ave.",
       "policies": [
@@ -1104,6 +1142,7 @@
           "19:00"
         ],
         [
+          "13:00",
           "19:00"
         ],
         [
@@ -1117,8 +1156,7 @@
           "19:00"
         ],
         [
-          "13:00",
-          "19:00"
+          "13:00"
         ]
       ],
       "scheduleNotes": [
@@ -1247,7 +1285,9 @@
       "id": "here-there-are-blueberries",
       "name": "Here There Are Blueberries",
       "week": [
-        [],
+        [
+          "19:00"
+        ],
         [],
         [
           "14:00",
@@ -1372,11 +1412,13 @@
       "id": "inter-alia",
       "name": "Inter Alia",
       "week": [
+        [],
+        [
+          "18:00"
+        ],
         [
           "19:00"
         ],
-        [],
-        [],
         [
           "13:00",
           "19:00"
@@ -1394,7 +1436,7 @@
       ],
       "scheduleNotes": [
         "",
-        "OPENING",
+        "",
         "",
         "",
         "",
