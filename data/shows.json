@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T02:31:04.767239+00:00",
+  "updatedAt": "2026-12-15T08:44:34.815441+00:00",
   "sources": {
     "schedule": "https://playbill.com/article/weekly-schedule-of-current-broadway-shows",
     "policies": "https://playbill.com/article/broadway-rush-lottery-and-standing-room-only-policies-com-116003"
   },
   "sourceWeek": [
-    "Mon. December 7",
-    "Tue. December 8",
-    "Wed. December 9",
-    "Thu. December 10",
-    "Fri. December 11",
-    "Sat. December 12",
-    "Sun. December 13"
+    "Mon. December 14",
+    "Tue. December 15",
+    "Wed. December 16",
+    "Thu. December 17",
+    "Fri. December 18",
+    "Sat. December 19",
+    "Sun. December 20"
   ],
   "durationMinutes": 180,
   "shows": [
@@ -230,6 +230,42 @@
       ]
     },
     {
+      "id": "awake-and-sing",
+      "name": "Awake and Sing!",
+      "week": [
+        [],
+        [
+          "19:00"
+        ],
+        [
+          "19:00"
+        ],
+        [
+          "19:00"
+        ],
+        [
+          "20:00"
+        ],
+        [
+          "20:00"
+        ],
+        [
+          "14:00"
+        ]
+      ],
+      "scheduleNotes": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "venue": "",
+      "policies": []
+    },
+    {
       "id": "blue-man-group",
       "name": "Blue Man Group",
       "week": [
@@ -251,7 +287,8 @@
         ],
         [
           "11:00",
-          "15:00"
+          "15:00",
+          "19:30"
         ]
       ],
       "scheduleNotes": [
@@ -1053,7 +1090,8 @@
           "19:00"
         ],
         [
-          "19:00"
+          "14:00",
+          "19:30"
         ],
         [
           "19:00"
@@ -1066,8 +1104,7 @@
           "19:30"
         ],
         [
-          "14:00",
-          "19:30"
+          "15:00"
         ]
       ],
       "scheduleNotes": [
@@ -1142,7 +1179,6 @@
           "19:00"
         ],
         [
-          "13:00",
           "19:00"
         ],
         [
@@ -1156,7 +1192,8 @@
           "19:00"
         ],
         [
-          "13:00"
+          "13:00",
+          "19:00"
         ]
       ],
       "scheduleNotes": [
@@ -1211,10 +1248,10 @@
       "id": "harry-potter-and-the-cursed-child",
       "name": "Harry Potter and the Cursed Child",
       "week": [
-        [],
         [
           "19:00"
         ],
+        [],
         [
           "19:00"
         ],
@@ -1414,13 +1451,13 @@
       "week": [
         [],
         [
-          "18:00"
-        ],
-        [
           "19:00"
         ],
         [
           "13:00",
+          "19:00"
+        ],
+        [
           "19:00"
         ],
         [
@@ -1674,7 +1711,8 @@
           "19:00"
         ],
         [
-          "19:00"
+          "14:00",
+          "19:30"
         ],
         [
           "19:00"
@@ -1687,8 +1725,7 @@
           "19:30"
         ],
         [
-          "14:00",
-          "19:30"
+          "15:00"
         ]
       ],
       "scheduleNotes": [
@@ -2023,7 +2060,7 @@
       "week": [
         [],
         [
-          "19:00"
+          "20:00"
         ],
         [
           "14:00",
@@ -2040,7 +2077,8 @@
           "20:00"
         ],
         [
-          "15:00"
+          "13:00",
+          "19:00"
         ]
       ],
       "scheduleNotes": [
@@ -3229,11 +3267,10 @@
           "19:00"
         ],
         [
+          "14:00",
           "19:00"
         ],
-        [
-          "19:00"
-        ],
+        [],
         [
           "19:00"
         ],
